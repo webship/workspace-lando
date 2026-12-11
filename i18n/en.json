@@ -1,0 +1,14 @@
+[
+  "A Drupal 11 recipe with web/ as the webroot; edit .lando.yml after.",
+  "Destroy (containers and data)",
+  "Info",
+  "Lando",
+  "LANDO",
+  "Logs (follow)",
+  "Rebuild",
+  "Restart",
+  "Scaffold a .lando.yml here (lando init)",
+  "Shell (lando ssh)",
+  "Start",
+  "Stop"
+]
