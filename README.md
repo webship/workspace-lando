@@ -1,5 +1,9 @@
 # @webship.co/workspace-lando
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-lando) · [GitHub](https://github.com/webship/workspace-lando) · [Issues](https://github.com/webship/workspace-lando/issues) · [Releases](https://github.com/webship/workspace-lando/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/lando) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Lando for the [Webship Workspace](https://github.com/webship/workspace) dashboard: the **LANDO**
 menu on every project folder that carries a .lando.yml, with the runtime's verbs as terminal sessions in
 the project, the up/down caption and the site link, and "Scaffold a .lando.yml here (lando init)" when a new folder is made.
@@ -7,14 +11,16 @@ A runtime of [`@webship.co/workspace-container`](https://github.com/webship/work
 
 A project is a Lando app when it carries `.lando.yml`; the name is the file's `name:`, the site link its first proxy host (`https://<name>.lndo.site` when the file has no proxy block).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-lando
+bash core/scripts/plugins.sh --require @webship.co/workspace-lando
 bash core/scripts/plugins.sh --activate lando --with-needs
 bash core/scripts/plugins.sh --install lando
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require lando --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 ## The items it carries
 
